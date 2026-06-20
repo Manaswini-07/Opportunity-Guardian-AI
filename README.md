@@ -41,13 +41,13 @@ Opportunity Guardian AI automatically:
 
 ## Features
 
-### 📧 Email Retrieval
+### Email Retrieval
 
 * Gmail API integration
 * Secure OAuth authentication
 * Real-time inbox scanning
 
-### 🤖 Opportunity Detection
+###  Opportunity Detection
 
 * Internship detection
 * Hackathon identification
