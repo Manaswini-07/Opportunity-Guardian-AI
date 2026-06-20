@@ -1,4 +1,4 @@
-# 🛡️ Opportunity Guardian AI
+#  Opportunity Guardian AI
 
 ## Overview
 
@@ -54,14 +54,14 @@ Opportunity Guardian AI automatically:
 * Opportunity classification
 * Important email prioritization
 
-### 📊 Dashboard
+###  Dashboard
 
 * Streamlit-based user interface
 * Opportunity overview
 * Email categorization
 * AI assistant interaction
 
-### 🚨 Important Opportunity Tracking
+###  Important Opportunity Tracking
 
 * Highlights high-priority emails
 * Reduces information overload
